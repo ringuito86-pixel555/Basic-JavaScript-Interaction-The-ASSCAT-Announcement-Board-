@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Announcement Board</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-bg">
+    <div class="card">
+      <div class="card-header">
+        <div class="icon-wrap">📢</div>
+        <div>
+          <div class="card-title">Announcement Board</div>
+          <div class="card-sub">IT 101 — Lab Activity</div>
+        </div>
+      </div>
+
+      <label class="input-label" for="msgInput">Type your announcement</label>
+      <input type="text" id="msgInput" placeholder="e.g. No class on Friday!" maxlength="200" />
+      <button id="postBtn">Post Announcement</button>
+
+      <hr class="divider" />
+
+      <div class="output-label">Board</div>
+      <div id="outputBox" class="empty">Your announcement will appear here...</div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
